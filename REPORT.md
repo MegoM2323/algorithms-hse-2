@@ -1,4 +1,4 @@
-# Задача A3. HyperMegaLogLog Pro Max++
+# Задача A3.
 
 ## Отчёт по реализации и анализу алгоритма HyperLogLog
 
