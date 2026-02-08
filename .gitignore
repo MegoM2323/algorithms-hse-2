@@ -1,0 +1,10 @@
+# Claude
+.claude/
+CLAUDE.md
+
+# Build
+build/
+
+# Binaries
+hyperloglog
+tests
